@@ -1,0 +1,5 @@
+$env:PATH = "$PWD\setup\node-v26.14.0-win-x64\node-v26.14.0-win-x64;" + $env:PATH
+npm.cmd install
+node server.js
+
+npm.cmd run tunnel

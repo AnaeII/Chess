@@ -1,0 +1,15 @@
+{
+"name": "anarchy-chess-pc",
+"version": "1.0.0",
+"description": "Jeu d'Anarchy Chess multijoueur léger pour PC en HTTPS sans ouverture de port",
+"main": "server.js",
+"scripts": {
+"start": "node server.js",
+"tunnel": "npx --yes localtunnel --port 3000"
+},
+"dependencies": {
+"express": "^4.18.2",
+"selfsigned": "^2.4.1",
+"socket.io": "^4.7.2"
+}
+}
